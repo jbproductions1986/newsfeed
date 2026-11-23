@@ -1,0 +1,302 @@
+{
+  "jahr": 2026,
+  "kw": 48,
+  "von": "2026-11-17",
+  "bis": "2026-11-23",
+  "stand": "2026-11-23",
+  "intro": "NDI 6.4 und zwei neue OBSBOT-PTZ-Kameras mit IP-Protokollen bestimmen die Broadcast-Woche; bei Licht sorgt Nanlite zur Inter BEE für günstige Spots. In den USA öffnet die FCC einen Spalt in der Drohnen-Verbotsliste, DJI selbst bleibt aussen vor. Bei Kameras gibt es Registrierungsfunde von Sony und Fujifilm und den offiziellen X Summit am 2. Dezember.",
+  "hinweis": "Jede Meldung enthält eine kurze Einschätzung für eine Broadcast-Firma mit Fokus auf Automatisierung und IP-Technik. In diesem automatischen Lauf waren viele Quellen nicht abrufbar (u. a. CineD, Newsshooter-Artikel teils, RedShark, ProVideo Coalition, Blackmagic, Adobe-Blog, No Film School, DroneDJ, Oscar Liang, GitHub, Companion, NewscastStudio, TVBEurope, Gyroflow und die Rumors-Startseiten ausser Photo Rumors und Fuji Rumors). Die Rubriken Schnitt und Foto haben deshalb keine neuen Meldungen; zu DaVinci Resolve, Adobe, Companion, Ubiquiti, Gyroflow, ST 2110 und IPMX fand sich nichts Belegbares im Berichtszeitraum. Bei einigen Meldungen war nur die Überschrift oder die Übersichtsseite lesbar; das steht dann im Text. Die Ausgabe hat darum weniger als die üblichen 20 Meldungen.",
+  "termine": [
+    {
+      "datum": "2026-11-23",
+      "label": "Woche ab 23.11.",
+      "text": "DJI Matrice 5T: erste Lieferung beim britischen Händler Heliguy erwartet (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2026-11-24",
+      "text": "Panasonic Lumix Collective in São Paulo; weitere Stationen: 25.11. Mailand, 4.12. Paris (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2026-12-01",
+      "text": "Bewerbungsschluss für die kanadische Counter-Drone-Sandbox in Ottawa (Meldung von DroneXL)"
+    },
+    {
+      "datum": "2026-12-01",
+      "label": "Dezember",
+      "text": "Blackmagic Ambisonic Microphone: Auslieferung laut CineD im Dezember (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2026-12-01",
+      "label": "Anfang Dez.",
+      "text": "Leica Q3 43 Monochrom erwartet (Angabe aus der Vorwoche übernommen)",
+      "geruecht": true
+    },
+    {
+      "datum": "2026-12-02",
+      "text": "Fujifilm X Summit in Paris, offiziell angekündigt; erwartet werden X-T6 und XF 50-140 mm f/2.8 II",
+      "geruecht": true
+    },
+    {
+      "datum": "2026-12-07",
+      "text": "Gesetzliche Frist für die FAA-Regel Part 108 (Flüge ausser Sicht) (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2027-01-01",
+      "label": "Anfang 2027",
+      "text": "Adobe: MCP-Anbindung für Premiere, After Effects, Photoshop und Illustrator für Creative-Cloud-Kunden (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "Ring Drone Cam (Innenraum-Drohne, 249 US-Dollar): geplanter Versand (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2027-09-28",
+      "label": "28.–30.9.2027",
+      "text": "SMPTE-Summit und NAB Show New York (29.–30.9.), Javits Center (Angabe aus der Vorwoche übernommen)"
+    }
+  ],
+  "items": [
+    {
+      "id": "ndi-6-4",
+      "kat": "broadcast",
+      "typ": "update",
+      "titel": "NDI 6.4 bringt Aufnahme- und Wiedergabe-APIs",
+      "kurz": "NDI hat Version 6.4 veröffentlicht. Ein NDI-Stream lässt sich damit in eine MKV-Datei mitschneiden, die schon während des Schreibens abspielbar ist. Dazu kommen HEVC 4:4:4, ein einstellbarer Empfangspuffer für WLAN und ein NDI Bridge Service für Linux.",
+      "warum": "Relevanz hoch: IP-Video im Studionetz ohne Zusatzhardware aufzeichnen – Einsatz: automatischer Mitschnitt aller NDI-Quellen einer Sendung per Skript oder Companion-Button, mit sofortigem Zugriff für den Schnitt.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/infrastructure/ip-networking/ndi-releases-latest-version-with-recording-playback-apis",
+      "datum": "2026-11-18",
+      "schlagzeile": true,
+      "datum_hinweis": "Datum aus der Archivübersicht von TV Technology; im Artikeltext steht keines."
+    },
+    {
+      "id": "obsbot-ptzr",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "OBSBOT stellt zwei PTZR-Kameras vor: Tail Air 2 und Tail 2 ADV",
+      "kurz": "Die Tail Air 2 hat einen 1-Zoll-Sensor, 4K bei 60 Bildern, AI Tracking 2.0 sowie SRT, RTSP und RTMP, optional NDI HX3. Die Tail 2 ADV bietet einen ½-Zoll-Sensor, 21-fach optischen Zoom, variable Blende und Anschlüsse wie 3G-SDI, HDMI, NDI HX3, FreeD und PoE+. Preise stehen im gelesenen Artikel nicht.",
+      "warum": "Relevanz hoch: PTZ mit IP-Protokollen und Tracking – Einsatz: ferngesteuerte Zusatzkamera im Studio oder Konferenzraum, die per NDI und Companion in der Regie automatisch Positionen anfährt.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/obsbot-unveils-2-new-ptzr-cameras",
+      "datum": "2026-11-19",
+      "schlagzeile": true
+    },
+    {
+      "id": "media-links-kairos",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "Media Links tritt dem Panasonic-Kairos-Partnerprogramm bei",
+      "kurz": "Media Links ist dem Kairos Alliance Partner Program beigetreten. Die Firmen haben getestet, wie sich Xscend und Kairos verbinden, um SDI- und IP-Signale in einer Produktion zu mischen; Tests mit JPEG XS sind geplant.",
+      "warum": "Relevanz mittel bis hoch: Brücke zwischen SDI-Bestand und IP – Einsatz: schrittweise Migration eines Studios, ohne alle Geräte auf einmal zu ersetzen.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/media-links-joins-panasonic-kairos-partner-program",
+      "datum": "2026-11-17"
+    },
+    {
+      "id": "smpte-authenticity",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "SMPTE-Report zu Content Authenticity nennt Anforderungen an Herkunftsnachweise",
+      "kurz": "SMPTE hat einen Engineering Report veröffentlicht, der auf einer Umfrage unter 127 Fachleuten beruht. Genannt werden durchgehende Provenienz-Informationen, Zusammenspiel mit C2PA und eine Einbindung in MXF, ohne den MXF-Kernstandard zu ändern. Technik allein kann laut SMPTE nicht beurteilen, ob Inhalte wahr sind.",
+      "warum": "Relevanz mittel: Herkunftsnachweise werden Teil der Medienkette – Einsatz: C2PA-Metadaten in Archiv und Playout prüfen, damit eigene Beiträge als echt erkennbar bleiben.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/standards/smpte-publishes-engineering-report-on-content-authenticity",
+      "datum": "2026-11-18"
+    },
+    {
+      "id": "wtvision-neoid",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "wTVision qualifiziert NEOiD-PTZ-Kameras für Virtual Sets und AR",
+      "kurz": "wTVision hat die NEOiD-PTZ-4K-Kameras in sein System wVSet für Virtual Sets und AR eingebunden. Pan-, Tilt-, Zoom- und Fokusdaten gehen per FreeD, ein externes Tracking ist laut Artikel nicht nötig. Kamera und Objektiv werden bei der Installation kalibriert.",
+      "warum": "Relevanz mittel: AR-Grafik mit günstigen PTZ-Kameras – Einsatz: virtuelle Studioerweiterung oder Grafikeinblendungen für Nachrichten ohne klassisches Tracking-System.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/virtual-production/wtvision-qualifies-neoid-ptz-cameras-for-virtual-sets-ar",
+      "datum": "2026-11-18"
+    },
+    {
+      "id": "lawo-ip-audio-spanien",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "Spanische Mediengruppe setzt Lawo-IP-Audio-Infrastruktur ein",
+      "kurz": "Laut Überschrift der TV-Technology-Meldung baut eine spanische Mediengruppe ihre Audioinfrastruktur mit Lawo auf IP-Basis auf. Der Artikel selbst war nicht abrufbar, weitere Angaben gibt es deshalb nicht.",
+      "warum": "Relevanz mittel: Referenz für IP-Audio – Einsatz: Vergleichsprojekt, wenn Audio im Studio über das Netzwerk statt über Kabel verteilt werden soll.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/spanish-media-group-deploys-lawo-ip-audio-infrastructure",
+      "datum": "2026-11-18"
+    },
+    {
+      "id": "hisong-airstudio",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Hisong AirStudio Muse: Mikrofon, Funk-Kopfhörer und Interface in einem Gerät",
+      "kurz": "Das System vereint Mikrofon, drahtlose Monitor-Ohrhörer und Audio-Interface mit 64 GB Speicher und USB-C. Laut Artikel kostet es 399 US-Dollar, der separate Funkempfänger 99 US-Dollar.",
+      "warum": "Relevanz gering bis mittel: kompakte Tonlösung – Einsatz: Interviews und Reportagen vor Ort, bei denen eine Person Ton aufnimmt und kontrolliert.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/hisong-unveils-airstudio-muse-audio-capture-system",
+      "datum": "2026-11-17"
+    },
+    {
+      "id": "sony-fuji-registrierungen",
+      "kat": "kamera",
+      "typ": "geruecht",
+      "titel": "Gerücht: Sony und Fujifilm lassen neue Kameras registrieren",
+      "kurz": "Photo Rumors berichtet über eine Sony-Registrierung WW816852, vermutlich eine günstige APS-C-Kamera mit Dual-Band-WLAN. Bei Fujifilm ist FF260003 die vierte noch nicht angekündigte Kamera in den Registrierungen; als mögliche Modelle nennt der Artikel X-T6, GFX180, X-H3 oder X-Pro4. Modell und Ausstattung bleiben Vermutung.",
+      "warum": "Relevanz gering: Foto-Hybridkameras – Einsatz: allenfalls B-Kamera für Social-Video, kein Broadcast-Bezug.",
+      "quelle": "Photo Rumors",
+      "url": "https://photorumors.com/2026/11/21/sony-and-fujifilm-registered-new-cameras/",
+      "datum": "2026-11-21",
+      "sicherheit": 2
+    },
+    {
+      "id": "fuji-x-summit-paris",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Fujifilm lädt am 2. Dezember zum X Summit nach Paris",
+      "kurz": "Fujifilm hat den X Summit für den 2. Dezember offiziell angekündigt. Welche Produkte gezeigt werden, nennt das Unternehmen nicht; Fuji Rumors erwartet die X-T6 und das XF 50-140 mm f/2.8 II, das ist eine Erwartung des Blogs.",
+      "warum": "Relevanz gering: Foto- und Hybridkamera – Einsatz: Termin merken, falls Fuji als leichte Zweitkamera für Reportagen interessant wird.",
+      "quelle": "Fuji Rumors",
+      "url": "https://fujirumors.com/fujifilm-officially-announces-x-summit-paris-on-december-2-fujifilm-x-t6-and-xf50-140mmf2-8-ii",
+      "datum": "2026-11-18",
+      "schlagzeile": true
+    },
+    {
+      "id": "nanlite-vela",
+      "kat": "licht",
+      "typ": "news",
+      "titel": "Nanlite vela 150 und 300: vier kompakte LED-Spots als Bi-Color und Full-Color",
+      "kurz": "Nanlite zeigt auf der Inter BEE die Spots vela 150b, 150c, 300b und 300c mit 150 und 300 Watt. Die 150-W-Modelle wiegen 900 Gramm, die 300-W-Modelle 2,23 Kilogramm. Laut Newsshooter kosten sie 199 bis 279 US-Dollar, derzeit mit 20 Prozent Black-Friday-Rabatt.",
+      "warum": "Relevanz mittel: günstige Spots für Studio und Aussen – Einsatz: Hintergrund- und Effektlicht in kleinen Studios, per App oder DMX steuerbar.",
+      "quelle": "Newsshooter",
+      "url": "https://www.newsshooter.com/2026/11/19/nanlite-vela-150b-150c-300b-300c-first-look-at-inter-bee-2026/",
+      "datum": "2026-11-19",
+      "schlagzeile": true
+    },
+    {
+      "id": "nanlite-pavoslim-fw",
+      "kat": "licht",
+      "typ": "update",
+      "titel": "Nanlite PavoSlim: Firmware erweitert Farbtemperaturbereich und DMX-Verhalten",
+      "kurz": "Neue Firmware für PavoSlim 60C, 60CL, 120C, 240C und 240CL erweitert den CCT-Bereich von 2700–7500 K auf 2400–12.000 K und ergänzt Einstellungen für das Verhalten bei DMX-Ausfall. Versionen: 120C V1.05.03, 60C/60CL V1.07.03, 240C/240CL V1.04.03.",
+      "warum": "Relevanz mittel: Update für vorhandene Leuchten – Einsatz: Studiolicht per DMX, das bei Signalverlust definiert reagiert statt unkontrolliert zu wechseln.",
+      "quelle": "Newsshooter",
+      "url": "https://www.newsshooter.com/2026/11/15/nanlite-pavoslim-60c-60cl-120c-240c-240cl-firmware-updates/",
+      "datum": "2026-11-15",
+      "hintergrund": true
+    },
+    {
+      "id": "fcc-23-drohnenhersteller",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "FCC nimmt 23 Drohnenhersteller unter Auflagen von der Verbotsliste aus",
+      "kurz": "Die FCC hat 71 Firmen, darunter 23 Drohnen- und Komponentenhersteller, bedingt von der Covered List ausgenommen; Voraussetzung ist ein Plan für US-Fertigung. DJI und Autel sind nicht dabei. Unter den Drohnen finden sich laut DroneXL vor allem Sprüh-, Schwerlast-, Liefer- und Inspektionsmodelle, kein Consumer-Kameramodell.",
+      "warum": "Relevanz gering bis mittel: Marktlage für Drohnen in den USA – Einsatz: Beschaffung neuer Kameradrohnen planen; für US-Einsätze ist kein DJI-Ersatz in Sicht.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/21/fcc-conditional-approvals-23-drone-makers-71-companies-onshoring/",
+      "datum": "2026-11-21",
+      "schlagzeile": true
+    },
+    {
+      "id": "fcc-spektrum-order",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "FCC beschliesst Drohnen-Spektrumsregeln mit 3:0",
+      "kurz": "Laut DroneXL hat die FCC eine Verordnung zu den Frequenzen 450 MHz, 24 GHz und 800 MHz für Drohnen einstimmig angenommen. Der Volltext war laut der gelesenen Übersichtsseite noch nicht veröffentlicht, Details fehlen deshalb. Angaben stammen nur aus der Übersicht, der Artikel selbst war nicht abrufbar.",
+      "warum": "Relevanz gering bis mittel: Funkregeln für Drohnen – Einsatz: beobachten, ob sich Steuer- und Videolinks für professionelle Flüge ändern.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/20/fcc-drone-spectrum-order-adopted-trusty-800-mhz-air-ground-drones/",
+      "datum": "2026-11-20"
+    },
+    {
+      "id": "dji-mandamus",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "DJI bittet Gericht, die FCC zu einer Entscheidung zu zwingen",
+      "kurz": "Laut DroneXL hat DJI das Neunte Berufungsgericht gebeten, die FCC zu einem Beschluss über seine Petition zur Covered List zu verpflichten. Die FCC sagt, das stütze ihre Position. Angaben aus der Übersichtsseite; der Artikel war nicht abrufbar.",
+      "warum": "Relevanz gering bis mittel: Zukunft von DJI auf dem US-Markt – Einsatz: Planungsgrundlage, ob DJI-Neuheiten in den USA verfügbar bleiben.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/21/dji-fcc-mandamus-petition-explained-51-drones/",
+      "datum": "2026-11-21"
+    },
+    {
+      "id": "dji-neo3-zweite-box",
+      "kat": "drohnen",
+      "typ": "geruecht",
+      "titel": "Gerücht: Zweite Neo-3-Verkaufsbox zeigt Variante ohne Controller",
+      "kurz": "Ein neues Foto soll zwei Verkaufskartons der DJI Neo 3 zeigen, einen mit RC Mini und einen nur mit der Drohne. Weitere Bestätigung nennt DroneXL laut Übersichtsseite nicht; der Artikel selbst war nicht abrufbar. Frühere Leaks nannten einen 1/1,1-Zoll-Sensor.",
+      "warum": "Relevanz gering: Mini-Drohne für Social – Einsatz: kleine Zusatzdrohne für Making-of und vertikale Clips.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/19/dji-neo-3-second-retail-box-no-rc-mini-controller/",
+      "datum": "2026-11-19",
+      "sicherheit": 2
+    },
+    {
+      "id": "easa-safety-review",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "EASA zählt für 2025 keine Drohnen-Todesopfer",
+      "kurz": "Der EASA-Sicherheitsbericht nennt laut DroneXL 39 Drohnenunfälle und schwere Vorfälle für 2025, keine Todesopfer und eine Kollision einer 249-Gramm-Drohne mit einem Ballon. Angaben aus der Übersichtsseite.",
+      "warum": "Relevanz gering: Regulierungsklima in Europa – Einsatz: Argument für Flugfreigaben bei Behörden und Veranstaltern.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/20/easa-annual-safety-review-2026-drone-accidents-no-deaths-balloon/",
+      "datum": "2026-11-20"
+    },
+    {
+      "id": "dji-flip-angebot",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "DJI Flip Fly More Combo mit RC 2 für 545 US-Dollar bei Amazon",
+      "kurz": "Das Bundle mit zwei Zusatzakkus, Ladehub, Tasche und RC 2 kostet laut DroneXL 545 US-Dollar statt 779 und ist damit der tiefste Preis seit dem Start. Der Händler ist ein Drittanbieter, das Angebot läuft bis Cyber Monday. Ein 65-W-Ladegerät und eine microSD-Karte fehlen. Die Kamera hat einen 1/1,3-Zoll-Sensor und filmt in 4K bis 60 Bilder.",
+      "warum": "Relevanz gering bis mittel: günstige Kameradrohne – Einsatz: Einstieg für Aussenaufnahmen und Sendungsvorspann, für bezahlte US-Arbeit gilt Part 107.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/11/22/dji-flip-fly-more-combo-545-amazon-black-friday-record-low/",
+      "datum": "2026-11-22"
+    },
+    {
+      "id": "instagram-edits-mcp",
+      "kat": "ki",
+      "typ": "news",
+      "titel": "Instagram Edits für Mac: KI-Agenten bauen Rohschnitte per MCP",
+      "kurz": "Instagrams Edits-App gibt es kostenlos für macOS mit 4K-Export. Über eine MCP-Schnittstelle können KI-Agenten die Werkzeuge nutzen und einen Rohschnitt bauen, den man danach manuell weiterbearbeitet. Voraussetzung sind Apple Silicon und ein Instagram-Konto. Die Meldung stützt sich auf einen Bericht von The Verge.",
+      "warum": "Relevanz mittel: zeigt den Trend zu MCP-Schnittstellen – Einsatz: Social-Clips für Sendungen per Agent vorschneiden lassen, ausgelöst aus einem Workflow-Werkzeug.",
+      "quelle": "Unite.AI",
+      "url": "https://www.unite.ai/instagrams-edits-for-mac-lets-ai-agents-build-rough-cuts/",
+      "datum": "2026-11-05",
+      "hintergrund": true
+    },
+    {
+      "id": "roughcut-ai",
+      "kat": "ki",
+      "typ": "news",
+      "titel": "Digital Nirvana RoughCut: KI-Rohschnitt mit Begründung und Export in alle Schnittsysteme",
+      "kurz": "RoughCut erstellt aus Rohmaterial sendefertige Rohschnitte und begründet jede Schnittentscheidung. Exporte sind für Avid, Premiere, Final Cut, DaVinci Resolve und OpenTimelineIO vorgesehen, dazu Mehrbenutzerbetrieb. Es ist eine Herstellermeldung ohne unabhängige Prüfung; die Vorführung war auf der IBC im September.",
+      "warum": "Relevanz hoch: Rohschnitt aus langem Material automatisieren – Einsatz: Highlight-Schnitte aus Sendungen und Events, mit Übergabe per XML an DaVinci Resolve.",
+      "quelle": "Digital Nirvana (Pressemitteilung)",
+      "url": "https://digital-nirvana.com/news/digital-nirvana-launches-roughcut-ai-video-editing-platform/",
+      "datum": "2026-09-03",
+      "hintergrund": true
+    },
+    {
+      "id": "bridge-prores-probe",
+      "kat": "broadcast",
+      "typ": "update",
+      "titel": "Bridge Technologies ergänzt Apple-ProRes-Unterstützung im VB440-Messgerät",
+      "kurz": "Laut Überschrift der TV-Technology-Meldung unterstützt die VB440-Probe von Bridge Technologies jetzt Apple ProRes. Der Artikel selbst wurde nicht gelesen, weitere Angaben gibt es deshalb nicht.",
+      "warum": "Relevanz gering bis mittel: Qualitätsüberwachung – Einsatz: Prüfung von Dateien und Streams im Netzwerk automatisiert überwachen.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/postproduction/bridge-technologies-adds-apple-prores-support-to-vb440-probe",
+      "datum": "2026-11-16"
+    },
+    {
+      "id": "rts-seven",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "Seven in Australien wählt RTS Comms für das neue Hauptquartier",
+      "kurz": "Laut Überschrift der TV-Technology-Meldung stattet RTS Comms das neue Hauptquartier des australischen Senders Seven aus. Der Artikel wurde nicht gelesen, weitere Angaben gibt es deshalb nicht.",
+      "warum": "Relevanz gering bis mittel: IP-Intercom im Grossprojekt – Einsatz: Vergleich für Kommunikationsstrukturen in der Regie.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/ip-networking/australias-seven-selects-rts-comms-for-new-headquarters",
+      "datum": "2026-11-19"
+    }
+  ]
+}
