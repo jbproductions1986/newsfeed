@@ -1,0 +1,333 @@
+{
+  "jahr": 2026,
+  "kw": 50,
+  "von": "2026-11-30",
+  "bis": "2026-12-07",
+  "stand": "2026-12-07",
+  "intro": "KI rückt direkt in die Schnittprogramme: DaVinci Resolve 21.2.1 baut die MCP-Anbindung für KI-Assistenten aus, und ein Plug-in lässt Premiere von Claude, Codex oder lokalen Modellen steuern. Im Kameramarkt setzen Nikon Z70 und Fujifilm X-T6 auf 8K im APS-C-Format. Bei den Drohnen muss die FCC vor Gericht auf DJI antworten, und die Frist für die US-Regel Part 108 läuft heute ab.",
+  "hinweis": "Jede Meldung enthält eine kurze Einschätzung für eine Broadcast-Firma mit Fokus auf Automatisierung und IP-Technik. Mehrere Seiten waren im automatischen Lauf nicht abrufbar (u. a. einzelne Artikel bei Newsshooter, CineD, Ross Video und Digital Production sowie das Archiv von TV Technology). Zu Companion, vMix und Gyroflow fand sich keine belegbare neue Version im Berichtszeitraum; bei Licht und Foto war die Woche ruhig. Das schliesst Neuheiten nicht aus.",
+  "termine": [
+    {
+      "datum": "2026-12-07",
+      "text": "Gesetzliche Frist für die FAA-Regel Part 108 (BVLOS); die Regel lag zuletzt noch zur Prüfung im Weissen Haus"
+    },
+    {
+      "datum": "2026-12-07",
+      "label": "7.–11.12.",
+      "text": "CVP «Cine Broadcast – The Convergence»: Live-Systeme zum Ausprobieren in London"
+    },
+    {
+      "datum": "2026-12-08",
+      "text": "World VFX Day, Livestream aus Dublin"
+    },
+    {
+      "datum": "2026-12-08",
+      "text": "OBSBOT Tail 2 ADV und Tail Air 2: allgemeiner Verkaufsstart (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2026-12-14",
+      "text": "IPMX: Einreichfrist für Produkte zum Testevent in Genf"
+    },
+    {
+      "datum": "2026-12-15",
+      "label": "Mitte Dezember",
+      "text": "Nikon Z70 und Fernauslöser WR-R12: Auslieferung"
+    },
+    {
+      "datum": "2026-12-20",
+      "text": "MOGRTizer: Einführungspreis endet"
+    },
+    {
+      "datum": "2026-12-21",
+      "label": "Ende Dezember",
+      "text": "Fujifilm X-T6: Auslieferung laut Händlerangaben"
+    },
+    {
+      "datum": "2027-01-01",
+      "label": "Januar",
+      "text": "Sony-Alpha-Event mit neuem High-End-Gehäuse",
+      "geruecht": true
+    },
+    {
+      "datum": "2027-01-01",
+      "label": "Anfang 2027",
+      "text": "Canon: neue EOS-R-Kameras, PowerShot und Objektive erwartet",
+      "geruecht": true
+    },
+    {
+      "datum": "2027-01-01",
+      "label": "Anfang 2027",
+      "text": "Adobe: MCP-Anbindung für Premiere, After Effects, Photoshop und Illustrator (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2027-01-06",
+      "label": "6.–9.1.",
+      "text": "CES 2027 in Las Vegas"
+    },
+    {
+      "datum": "2027-01-18",
+      "label": "18.–22.1.",
+      "text": "IPMX-Test- und Zertifizierungsevent bei der EBU in Genf"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "Ring Drone Cam: geplanter Versand (Angabe aus der Vorwoche übernommen)"
+    },
+    {
+      "datum": "2027-02-02",
+      "label": "2.–5.2.",
+      "text": "ISE in Barcelona (Fira Gran Via)"
+    },
+    {
+      "datum": "2027-02-14",
+      "label": "14.–18.2.",
+      "text": "HPA Tech Retreat in La Quinta, Kalifornien"
+    },
+    {
+      "datum": "2027-04-04",
+      "label": "4.–7.4.",
+      "text": "NAB Show Las Vegas (Konferenzen ab 3.4.)"
+    },
+    {
+      "datum": "2027-05-12",
+      "label": "12.–13.5.",
+      "text": "MPTS in London (Olympia)"
+    },
+    {
+      "datum": "2027-09-28",
+      "label": "28.–30.9.2027",
+      "text": "SMPTE-Summit und NAB Show New York (29.–30.9.), Javits Center (Angabe aus der Vorwoche übernommen)"
+    }
+  ],
+  "items": [
+    {
+      "id": "finlandia-hall-ipmx",
+      "kat": "broadcast",
+      "typ": "news",
+      "titel": "Finlandia-Halle in Helsinki stellt Videotechnik auf IPMX um",
+      "kurz": "Bei der Renovierung ersetzt das Konzert- und Kongresshaus Teile seiner SDI- und HDMI-Verkabelung durch AV-over-IP mit Matrox-ConvertIP-Encodern und -Decodern im IPMX-Standard, gesteuert über ConductIP. SDVoE schied aus, weil es 10 GbE verlangt; das Haus bleibt bei 1 GbE auf Kupfer. Weitere Bereiche sollen in späteren Bauphasen folgen, der Weg zu ST 2110 bleibt offen.",
+      "warum": "Relevanz hoch: IPMX läuft in einem grossen Haus auf vorhandenem 1-GbE-Netz – Einsatz: Monitorverteilung und Signalwege in Studio und Eventräumen ohne Netzwerk-Neubau auf IP umstellen.",
+      "quelle": "AVNation",
+      "url": "https://avnation.tv/2026/12/03/finlandia-hall-ipmx-adoption-avweek",
+      "datum": "2026-12-03",
+      "schlagzeile": true
+    },
+    {
+      "id": "viz-engine-5-6-splatting",
+      "kat": "broadcast",
+      "typ": "update",
+      "titel": "Viz Engine 5.6 bringt Gaussian Splatting ins virtuelle Studio",
+      "kurz": "Vizrt unterstützt in Viz Engine 5.6 Gaussian Splatting als separat lizenzierte Funktion. Reale Orte lassen sich damit fotorealistisch erfassen statt als 3D-Modell nachbauen; Perspektive und Parallaxe stimmen auch bei getrackter, bewegter Kamera. Viz Artist 5.6 erhält zudem eine Vorlagenbibliothek mit fertigen Szenen.",
+      "warum": "Relevanz mittel bis hoch: schnellere virtuelle Sets – Einsatz: echte Drehorte einscannen und als Hintergrund oder Set-Erweiterung im Studio mit Kameratracking nutzen.",
+      "quelle": "TV Technology",
+      "url": "https://www.tvtechnology.com/production/virtual-production/new-viz-engine-5-6-integrates-gaussian-splatting",
+      "datum": "2026-11-30"
+    },
+    {
+      "id": "desktop-video-16-6",
+      "kat": "broadcast",
+      "typ": "update",
+      "titel": "Blackmagic Desktop Video 16.6 behebt Fehler bei DeckLink IP",
+      "kurz": "Das Wartungsupdate mit passendem SDK korrigiert acht Fehler, alle bei den vier DeckLink-IP-Karten. Behoben sind unter anderem verlorene Netzwerkeinstellungen nach Neustart, Probleme mit Multicast-Ports, eine NMOS-Registry-Konfiguration sowie Versatz von Bild und Ton bei Wiedergabe und Aufnahmestart. Antworten auf NMOS IS-05 sollen gleichmässiger kommen.",
+      "warum": "Relevanz hoch für ST-2110-Rechner: stabilere Karten im IP-Netz – Einsatz: Ingest- und Playout-Rechner mit DeckLink IP aktualisieren und NMOS-Steuerung danach testen.",
+      "quelle": "CineD",
+      "url": "https://www.cined.com/blackmagic-desktop-video-16-6-released-nmos-network-fixes-av-sync-decklink-ip/",
+      "datum": "2026-12-01"
+    },
+    {
+      "id": "unifi-network-11-1-offiziell",
+      "kat": "broadcast",
+      "typ": "update",
+      "titel": "Ubiquiti stellt UniFi Network 11.1 offiziell vor",
+      "kurz": "Nach dem Release Candidate der Vorwoche beschreibt Ubiquiti die Version im eigenen Blog. Neu sind SuperNets für VLANs über mehrere Standorte, Blueprints für einheitliche Richtlinien und Zero-Touch-Bereitstellung von Switches aus Gerätevorlagen. Ob die Version bereits allgemein verfügbar ist, geht aus dem Beitrag nicht hervor.",
+      "warum": "Relevanz mittel bis hoch: weniger Handarbeit bei mehreren Standorten – Einsatz: Studio- und Aussenstandorte mit gleichen VLAN- und Port-Profilen betreiben.",
+      "quelle": "Ubiquiti Blog",
+      "url": "https://blog.ui.com/de/article/introducing-unifi-network-11-1",
+      "datum": "2026-11-26",
+      "hintergrund": true
+    },
+    {
+      "id": "nikon-z70",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Nikon Z70: APS-C-Kamera mit 8K/60p N-RAW und Timecode",
+      "kurz": "Die Z70 hat einen 41-Megapixel-Sensor und zeichnet intern 12-Bit-N-RAW bis 8K/60p auf, dazu ProRes RAW HQ, ProRes 422 HQ und H.265. Sie bietet Proxy-Aufnahme, 32-Bit-Float-Audio, Timecode und eine Tally-Lampe. Das Gehäuse kostet 2196.95 US-Dollar und soll Mitte Dezember kommen.",
+      "warum": "Relevanz mittel: kompakte Kamera mit Profi-Codecs – Einsatz: B-Kamera oder Remote-Kamera mit Timecode für Mehrkameraproduktionen.",
+      "quelle": "Newsshooter",
+      "url": "https://www.newsshooter.com/2026/12/02/nikon-z70-aps-c-mirrorless-hybrid-41mp-dx-format-bsi-cmos-sensor-8k-60p-n-raw-4k-120p-video-recording/",
+      "datum": "2026-12-02",
+      "schlagzeile": true
+    },
+    {
+      "id": "fujifilm-x-t6",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Fujifilm X-T6 offiziell: 40 MP, 8K und weisse Pixel für den Autofokus",
+      "kurz": "Am X Summit in Paris hat Fujifilm die X-T6 vorgestellt. Der 40,2-Megapixel-Sensor nutzt weisse Pixel für die Phasenerkennung, Video geht bis 8K/30p in 10 Bit 4:2:2 mit F-Log2. Neu sind KI-gestützte Rauschminderung und Motiverkennung. Das Gehäuse kostet 2099.95 US-Dollar, Versand ab Ende Dezember.",
+      "warum": "Relevanz gering bis mittel: Hybridkamera – Einsatz: leichte Zweitkamera für Reportage und Making-of.",
+      "quelle": "Imaging Resource",
+      "url": "https://www.imaging-resource.com/news/fujifilm-x-t6-officially-announced",
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "insta360-ace-pro-3",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Insta360 Ace Pro 3: Action-Kamera mit Autofokus und Wechselobjektiven",
+      "kurz": "Die in China vorgestellte Kamera hat einen quadratischen 50-Megapixel-Sensor, filmt 8K/30p und besitzt ein 22-mm-Objektiv mit variabler Blende. Als Zubehör sind ein Weitwinkel, ein 50-mm-Tele und ein Cine-Vorsatz angekündigt. Der Preis liegt in China bei rund 3300 Yuan; ein weltweiter Termin fehlt.",
+      "warum": "Relevanz gering bis mittel: Action-Kamera mit mehr Bildkontrolle – Einsatz: kleine POV- oder Versteckkamera mit Autofokus bei Aussendrehs.",
+      "quelle": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/01/insta360-ace-pro-3-is-a-three-in-one-action-vlogging-and-mirrorless-style-camera/",
+      "datum": "2026-12-01"
+    },
+    {
+      "id": "leica-q3-43-monochrom",
+      "kat": "kamera",
+      "typ": "news",
+      "titel": "Leica Q3 43 Monochrom mit 60-MP-Schwarzweiss-Sensor ist da",
+      "kurz": "Die Kompaktkamera hat einen 60-Megapixel-Sensor ohne Farbfilter und das 43-mm-Objektiv f/2. Sie signiert Aufnahmen direkt per C2PA. Der Preis liegt bei 8500 US-Dollar, eine Sonderedition ist auf 999 Stück begrenzt. Das in der Vorwoche gemeldete Gerücht hat sich damit bestätigt.",
+      "warum": "Relevanz gering: Fotokamera – Einsatz: kein Broadcast-Bezug, C2PA zeigt aber den Trend zu Herkunftsnachweisen ab Aufnahme.",
+      "quelle": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/03/the-leica-q3-43-monochrom-has-a-black-and-white-60mp-sensor-and-43mm-f-2-lens/",
+      "datum": "2026-12-03"
+    },
+    {
+      "id": "canon-anfang-2027",
+      "kat": "kamera",
+      "typ": "geruecht",
+      "sicherheit": 1,
+      "titel": "Gerücht: Canon verschiebt neue Kameras auf Anfang 2027",
+      "kurz": "Laut No Film School bereitet Canon zum Jahresbeginn mehrere Neuheiten vor, ursprünglich waren sie wohl für das Jahresende geplant. Genannt werden ein PowerShot-Modell, möglicherweise zwei EOS-R-Kameras sowie ein 90-mm-Objektiv, ein 24-70-mm-Zoom und ein weiteres Supertele. Daten und Termine sind unbestätigt.",
+      "warum": "Relevanz gering bis mittel: mögliche neue Gehäuse – Einsatz: Canon-Beschaffungen ohne Eile bis nach den Ankündigungen schieben.",
+      "quelle": "No Film School",
+      "url": "https://nofilmschool.com/canon-rumors-2027",
+      "datum": "2026-11-25",
+      "hintergrund": true
+    },
+    {
+      "id": "dedolight-neustart",
+      "kat": "licht",
+      "typ": "news",
+      "titel": "Dedolight: neue Münchner Firma übernimmt die Marke",
+      "kurz": "Nach der Insolvenz von Dedo Weigert Film führt die neue Dedolight GmbH in München die Marke weiter. Dahinter stehen frühere Mitarbeitende, Entwickler und Unterstützer aus der Branche. Bestehende Kunden sollen weltweit weiter betreut werden.",
+      "warum": "Relevanz gering bis mittel: Ersatzteile und Service für Dedo-Leuchten – Einsatz: Bestand an Dedolights prüfen und Service-Kontakt neu klären.",
+      "quelle": "CineD",
+      "url": "https://www.cined.com/?p=449919",
+      "datum": "2026-11-30"
+    },
+    {
+      "id": "dji-fcc-mandamus",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "Gericht verlangt Antwort der FCC auf DJI-Antrag",
+      "kurz": "Das Bundesberufungsgericht des Ninth Circuit hat die FCC aufgefordert, auf DJIs Antrag zu antworten, statt ihn abzuweisen. DJI will erreichen, dass die Behörde über seine Beschwerde gegen die Covered List entscheidet. Ein Urteil in der Sache ist das nicht: Neue DJI-Modelle bekommen in den USA weiterhin keine Zulassung, bereits zugelassene bleiben im Handel.",
+      "warum": "Relevanz mittel: entscheidet mit, welche DJI-Geräte künftig verfügbar sind – Einsatz: Ersatz- und Neubeschaffung von Drohnen nicht allein auf neue DJI-Modelle ausrichten.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/12/05/dji-mandamus-fcc-ordered-to-answer/",
+      "datum": "2026-12-05",
+      "schlagzeile": true
+    },
+    {
+      "id": "part-108-frist",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "FAA-Regel Part 108: gesetzliche Frist läuft am 7. Dezember ab",
+      "kurz": "Bis heute müsste die FAA laut Gesetz die endgültige Regel für routinemässige Flüge ausser Sichtweite veröffentlichen. Der Entwurf liegt seit 10. Juli zur Prüfung beim Weissen Haus. Bis die Regel gilt, brauchen solche Flüge in den USA Einzelgenehmigungen.",
+      "warum": "Relevanz gering: betrifft Drehs in den USA – Einsatz: Planung von BVLOS-Flügen dort weiter mit Einzelgenehmigung rechnen.",
+      "quelle": "AVweb",
+      "url": "https://avweb.com/?p=400824",
+      "datum": "2026-12-03"
+    },
+    {
+      "id": "dji-goggles-3-visor",
+      "kat": "drohnen",
+      "typ": "news",
+      "titel": "Software-Hack soll DJI Goggles 3 analoges FPV beibringen",
+      "kurz": "Die Software Visor erweitert die DJI Goggles 3 um Funktionen, die DJI nicht anbietet, etwa Simulator-Anzeige oder höhere Bitrate am Videoausgang. Analoger Empfang ohne Zusatzhardware ist angekündigt, aber noch nicht veröffentlicht. Die Plug-ins kosten einzeln, und der Eingriff kann die Garantie gefährden.",
+      "warum": "Relevanz gering: Bastellösung – Einsatz: allenfalls die Videoausgabe der Brille für Kundenmonitore testen, nicht für Produktivflüge.",
+      "quelle": "Oscar Liang",
+      "url": "https://oscarliang.com/dji-goggles-3-visor-analog-hack/",
+      "datum": "2026-12-01"
+    },
+    {
+      "id": "dji-neo-3-preis",
+      "kat": "drohnen",
+      "typ": "geruecht",
+      "sicherheit": 2,
+      "titel": "Gerücht: DJI Neo 3 soll in Europa rund 600 Euro kosten",
+      "kurz": "Ein bekannter Leaker nennt vorläufige Europreise: etwa 600 Euro für die Drohne, 745 Euro im Fly More Combo und 885 Euro im Motion-Fly-Set. Frühere Leaks zeigen 192,7 Gramm Gewicht, einen quadratischen 1/1,1-Zoll-Sensor und die Fernsteuerung RC Mini im Combo. DJI hat nichts angekündigt.",
+      "warum": "Relevanz gering bis mittel: deutlich teurer, aber mit grösserem Sensor – Einsatz: leichte Drohne für Social-Clips und Making-of unter 250 Gramm.",
+      "quelle": "DroneXL",
+      "url": "https://dronexl.co/2026/12/03/dji-neo-3-price-leak-600-euros-neo-2",
+      "datum": "2026-12-03"
+    },
+    {
+      "id": "resolve-21-2-1",
+      "kat": "schnitt",
+      "typ": "update",
+      "titel": "DaVinci Resolve 21.2.1: mehr Audiokanäle und ausgebaute MCP-Anbindung",
+      "kurz": "Die Version erhöht die Kanalzahl der Audiobusse auf 2048, verbessert die Audiosynchronisation und unterstützt das Blackmagic Ambisonic Microphone. Die MCP-Schnittstelle für KI-Assistenten erhält neue Fähigkeiten und tiefere Integration. Dazu kommen Dolby Vision für vertikale Timelines in IMF und zahlreiche Fehlerkorrekturen.",
+      "warum": "Relevanz hoch: Resolve wird per KI-Agent steuerbar – Einsatz: wiederkehrende Schritte wie Projektanlage, Stringouts oder Exporte über MCP automatisieren.",
+      "quelle": "Newsshooter",
+      "url": "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/",
+      "datum": "2026-12-02",
+      "schlagzeile": true
+    },
+    {
+      "id": "syntheyes-2027-ofx",
+      "kat": "schnitt",
+      "typ": "update",
+      "titel": "SynthEyes 2027 bringt Objektivverzerrung als OFX in Fusion, Nuke und Flame",
+      "kurz": "Ein OFX-Plug-in übernimmt das gelöste Objektivmodell aus SynthEyes und wendet die Verzerrung direkt im Compositing an. Animierte Verzerrung braucht so keine Verzerrungskarte je Bild mehr. Das Plug-in selbst ist kostenlos, SynthEyes gibt es als Kauf- oder Abolizenz.",
+      "warum": "Relevanz gering bis mittel: VFX-Werkzeug – Einsatz: Grafiken und virtuelle Elemente in Fusion passgenau ins Kamerabild setzen.",
+      "quelle": "Digital Production",
+      "url": "https://digitalproduction.com/2026/12/02/syntheyes-2027-ofx-lens-distortion/",
+      "datum": "2026-12-02"
+    },
+    {
+      "id": "premiere-automation-agent",
+      "kat": "ki",
+      "typ": "news",
+      "titel": "Automation Agent: KI steuert Premiere per Anweisung in normaler Sprache",
+      "kurz": "Das Plug-in von mamoworld verbindet Premiere mit OpenAI Codex, Anthropic Claude oder lokalen Modellen über LM Studio. Es bietet wiederverwendbare Abläufe, etwa einen Rohschnitt aus dem Transkript oder das Verpixeln von bis zu 32 Gesichtern, wobei die Gesichtserkennung lokal läuft. Nötig ist Premiere ab 26.5; einen Preis nennt der Artikel nicht, es gibt eine Testversion.",
+      "warum": "Relevanz hoch: KI-Automatisierung im laufenden Projekt – Einsatz: Interviews vorschneiden und Gesichter für Datenschutz automatisch verpixeln, mit lokalem Modell ohne Upload.",
+      "quelle": "Digital Production",
+      "url": "https://digitalproduction.com/2026/11/30/automate-adobe-premiere-with-ai/",
+      "datum": "2026-11-30",
+      "schlagzeile": true
+    },
+    {
+      "id": "beeble-switchfill",
+      "kat": "ki",
+      "typ": "news",
+      "titel": "Beeble SwitchFill: KI-Retusche für bewegte Bilder in 4K",
+      "kurz": "Mit Maske, Referenzbild und Textanweisung ersetzt oder entfernt das Werkzeug Objekte im Bild, etwa Personen, Seile oder Requisiten; ausserhalb der Maske bleibt das Material unverändert. Möglich sind bis 15 Sekunden in bis zu 4K, ausgegeben als ProRes 422 HQ in 10 Bit. Es läuft in der Cloud und rechnet über Credits ab.",
+      "warum": "Relevanz mittel: schnelle Bildretusche ohne VFX-Abteilung – Einsatz: störende Elemente in Werbe- und Imageclips entfernen; Rechte am Material vor dem Hochladen klären.",
+      "quelle": "Digital Production",
+      "url": "https://digitalproduction.com/2026/12/01/beeble-switchfill-video-inpainting/",
+      "datum": "2026-12-01"
+    },
+    {
+      "id": "xbotgo-falcon-fleet",
+      "kat": "ki",
+      "typ": "news",
+      "titel": "XbotGo Falcon Fleet: drei KI-Kameras mit automatischer Bildauswahl",
+      "kurz": "Das System nutzt drei KI-Kameras rund um ein Basketballfeld; die Software wählt die Kamera automatisch, zeigt Grafiken und erstellt Wiederholungen. Nach dem Spiel entstehen Highlights in der Cloud. Es gibt eine mobile und eine feste Variante, Preis und Marktstart fehlen. Quelle ist eine bezahlte Pressemitteilung.",
+      "warum": "Relevanz mittel: automatische Mehrkamera-Regie für kleine Sportproduktionen – Einsatz: Konzept für unbemannte Amateursport-Streams prüfen; Vorführung an der CES im Januar.",
+      "quelle": "PR Newswire via Yahoo Finance (bezahlte Pressemitteilung)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/xbotgo-previews-falcon-fleet-sports-130000875.html",
+      "datum": "2026-12-04"
+    },
+    {
+      "id": "photoshop-2027-test",
+      "kat": "foto",
+      "typ": "news",
+      "titel": "Photoshop 2027 im Test: starke Werkzeuge, aber KI verändert ganze Bilder",
+      "kurz": "Phototrend hat Version 28.0 getestet, mit Relight, Generative Restyle und dem Entfernen von Objekten samt Schatten. Relight und Restyle deuten laut Test das ganze Bild neu, ein farbiges Relight veränderte sogar Gesichtszüge. Mehrere Funktionen nutzen Modelle von Google, OpenAI und FLUX und verbrauchen Credits.",
+      "warum": "Relevanz mittel: KI-Funktionen haben Folgen für Echtheit und Metadaten – Einsatz: interne Regeln festlegen, welche Funktionen für Pressebilder und Thumbnails erlaubt sind.",
+      "quelle": "Phototrend",
+      "url": "https://phototrend.fr/en/2026/12/photoshop-2027-review/",
+      "datum": "2026-12-01"
+    }
+  ]
+}
